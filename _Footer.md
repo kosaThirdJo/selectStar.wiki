@@ -1,0 +1,2 @@
+- [Github-repo](https://github.com/kosaThirdJo/selectStar)
+- [Github-wiki](https://github.com/kosaThirdJo/selectStar/wiki)
